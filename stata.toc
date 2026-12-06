@@ -1,0 +1,3 @@
+v 3
+d bsmlogit: Stata package for multinomial prediction model validation
+p bsmlogit Bootstrap internal validation of multinomial logistic prediction models
