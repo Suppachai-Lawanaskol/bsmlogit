@@ -1,7 +1,0 @@
-v 3
-d bsmlogit: Bootstrap internal validation of multinomial logistic prediction models
-d Suppachai Lawanaskol and Jayanton Patumanond
-d Version 1.0.1, 07 December 2026
-d Requires Stata 16 or later. Optional PDI is installed from SSC if absent.
-f bsmlogit.ado
-f bsmlogit.sthlp
